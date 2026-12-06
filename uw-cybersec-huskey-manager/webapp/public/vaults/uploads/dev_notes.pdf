@@ -1,0 +1,39 @@
+%PDF-1.5
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 317 >>
+stream
+BT
+/F1 18 Tf
+54 738 Td
+(Fictional Developer Vault Notes) Tj
+/F1 11 Tf
+0 -26 Td
+(Synthetic sample. All projects and events in this file are invented.) Tj
+0 -16 Td
+(Project Moon Toast: add a button that compliments imaginary robots.) Tj
+0 -16 Td
+(Next task: teach the unit tests to count imaginary marshmallows.) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /XRef /Size 7 /Root 1 0 R /W [1 2 2] /Filter /ASCIIHexDecode /Length 71 >>
+stream
+000000FFFF010009000001003a000001007300000100f1000001013700000102a60000>
+endstream
+endobj
+startxref
+678
+%%EOF
