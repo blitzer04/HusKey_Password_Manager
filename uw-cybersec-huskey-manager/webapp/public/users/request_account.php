@@ -2,8 +2,8 @@
 include '../components/loggly-logger.php';
 
 $servername = "backend-mysql-database";
-$username = "user";
-$password = "supersecretpw";
+$username = getenv('MYSQL_USER');
+$password = getenv('MYSQL_PASSWORD');
 $dbname = "password_manager";
 
 $conn = new mysqli($servername, $username, $password, $dbname);

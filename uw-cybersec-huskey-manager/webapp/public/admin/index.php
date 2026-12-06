@@ -4,8 +4,8 @@ include '../components/authenticate.php';
 include '../components/admin-authorization.php';
 
 $hostname = 'backend-mysql-database';
-$username = 'user';
-$password = 'supersecretpw';
+$username = getenv('MYSQL_USER');
+$password = getenv('MYSQL_PASSWORD');
 $database = 'password_manager';
 
 $conn = new mysqli($hostname, $username, $password, $database);

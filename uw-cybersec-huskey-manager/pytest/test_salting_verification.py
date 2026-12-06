@@ -1,3 +1,5 @@
+import os
+
 import pytest
 import mysql.connector
 
@@ -9,8 +11,8 @@ def test_verify_unique_salts():
     # Connect using credentials that match your init.sql and docker setup
     db = mysql.connector.connect(
         host="localhost",           # Use "127.0.0.1" if localhost fails
-        user="user",                # Matches init.sql
-        password="supersecretpw",   # Matches init.sql
+        user=os.getenv("MYSQL_USER", "user"),
+        password=os.environ["MYSQL_PASSWORD"],
         database="password_manager" # Matches init.sql
     )
     cursor = db.cursor(dictionary=True)
