@@ -1,6 +1,6 @@
 ### UW HusKey Manager
 
-This project is a containerized password management application developed as part of my cybersecurity coursework at the University of Washington. It serves as a practical demonstration of secure software development, role-based access control (RBAC), and defensive programming against common web vulnerabilities.
+HusKey is a local security exercise that demonstrates role-based access control and defensive regression testing in a containerized PHP/MySQL vault. It is not intended to store real credentials or to be deployed publicly.
 
 ---
 
@@ -22,7 +22,7 @@ The application is structured to decouple the presentation layer from the core b
 | Component | Responsibility |
 | :--- | :--- |
 | **Backend** | PHP 7.4-FPM handling authentication logic and vault operations. |
-| **Database** | MySQL instance managing RBAC tables and encrypted credential storage. |
+| **Database** | MySQL stores users, password hashes, vault records and role assignments. Demo vault entries are not encrypted at rest by the application. |
 | **Web Server** | Nginx configured for secure request routing and static asset serving. |
 | **Testing** | Automated `pytest` suite for functional and security regression testing. |
 
@@ -50,7 +50,7 @@ cp .env.example .env
 docker compose up --build -d --wait
 ```
 
-Open <http://localhost/login.php>. The stack binds HTTP and MySQL to loopback and does not use the iSchool CA. It is for local coursework only; do not expose it publicly or use it to store real credentials. Leave `LOGGLY_TOKEN` blank to log locally.
+Open <http://localhost/login.php>. The stack binds HTTP and MySQL to loopback. Use it only with synthetic data on your local machine. Leave `LOGGLY_TOKEN` blank to log locally.
 
 Run `docker compose down` to stop the stack. MySQL initializes its schema and demo data on first startup; changing the database passwords in `.env` does not change passwords in an existing volume.
 
